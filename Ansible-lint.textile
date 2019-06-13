@@ -1,0 +1,8 @@
+
+https://github.com/ansible/ansible-lint
+
+ansible-lint checks playbooks for practices and behaviour that could potentially be improved.
+
+pip install ansible-lint
+
+pip install git+https://github.com/ansible/ansible-lint.git
