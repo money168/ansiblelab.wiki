@@ -1,0 +1,10 @@
+https://8gwifi.org/docs/kube-nginx.jsp
+
+https://8gwifi.org/docs/ansible-kube-install.jsp
+
+https://8gwifi.org/docs/kube-install.jsp
+
+https://8gwifi.org/docs/kube-jenkins.jsp
+
+https://8gwifi.org/docs/nginx-secure.jsp
+
