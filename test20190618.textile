@@ -13,3 +13,10 @@ https://dywang.csie.cyut.edu.tw/dywang/security/security.html
 https://qiita.com/joji/items/021614bd313c2fc81745
 
 https://tsoliangwu0130.gitbooks.io/learn-ansible-and-jenkins-in-30-days/content/jenkins/jenkins-scm-and-trigger.html
+
+https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-ansible-automation-tool-for-it-management-on-centos-7-ubuntu-14-04-fedora-22-part-1.html
+
+https://www.itzgeek.com/how-tos/linux/centos-how-tos/how-to-install-and-configure-gitlab-on-centos-7-ubuntu-18-04-debian-9.html
+
+https://www.itzgeek.com/how-tos/linux/centos-how-tos/how-to-install-kubernetes-on-centos-7-ubuntu-18-04-16-04-debian-9.html
+
