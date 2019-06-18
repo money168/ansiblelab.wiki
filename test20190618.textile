@@ -8,3 +8,4 @@ https://8gwifi.org/docs/kube-jenkins.jsp
 
 https://8gwifi.org/docs/nginx-secure.jsp
 
+https://dywang.csie.cyut.edu.tw/dywang/security/security.html
