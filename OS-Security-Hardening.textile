@@ -1,0 +1,7 @@
+OS 資安強化(Security Hardening)
+
+常見的 OS / Security 準則
+CIS : Red Hat Enterprise Linux 7 Benchmark v1.1.0
+RedHat : A Guide to Securing Red Hat Enterprise Linux
+NSA: Red Hat Enterprise Linux Secure Configuration Guide
+UT CheckList : https://security.utexas.edu/os-hardening-checklist
