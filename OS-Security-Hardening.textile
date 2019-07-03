@@ -5,3 +5,6 @@ CIS : Red Hat Enterprise Linux 7 Benchmark v1.1.0
 RedHat : A Guide to Securing Red Hat Enterprise Linux
 NSA: Red Hat Enterprise Linux Secure Configuration Guide
 UT CheckList : https://security.utexas.edu/os-hardening-checklist
+
+shc 加密shell scripts及執行時間
+https://tpu.thinkpower.com.tw/tpu/articleDetails/814
