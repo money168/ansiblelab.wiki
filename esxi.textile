@@ -1,0 +1,44 @@
+vmware_host_snmp – Configures SNMP on an ESXi host system
+https://docs.ansible.com/ansible/latest/modules/vmware_host_snmp_module.html
+
+
+---
+- name: Enable and configure SNMP community
+  vmware_host_snmp:
+    hostname: '{{ esxi_hostname }}'
+    username: '{{ esxi_username }}'
+    password: '{{ esxi_password }}'
+    community: [ test ]
+    state: enabled
+    validate_certs: no
+  delegate_to: localhost
+
+- name: Configure SNMP traps and filters
+  vmware_host_snmp:
+    hostname: '{{ esxi_hostname }}'
+    username: '{{ esxi_username }}'
+    password: '{{ esxi_password }}'
+    community: [ test ]
+    trap_targets:
+      - hostname: 192.168.1.100
+        port: 162
+        community: test123
+      - hostname: 192.168.1.101
+        port: 162
+        community: test1234
+    trap_filter:
+      - 1.3.6.1.4.1.6876.4.1.1.0
+      - 1.3.6.1.4.1.6876.4.1.1.1
+    state: enabled
+    validate_certs: no
+  delegate_to: localhost
+
+- name: Disable SNMP
+  vmware_host_snmp:
+    hostname: '{{ esxi_hostname }}'
+    username: '{{ esxi_username }}'
+    password: '{{ esxi_password }}'
+    state: disabled
+    validate_certs: no
+  delegate_to: localhost
+---
