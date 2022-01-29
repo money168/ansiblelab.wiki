@@ -11,5 +11,9 @@ LINSTOR用户指南
 https://linbit.com/drbd-user-guide/linstor-guide-1_0-cn/  
 https://linbit.com/user-guides/  
 
+DRBD9 使用說明
+https://dommgifer.gitbook.io/knowledge/other/drbd9-shi-yong-shui-ming
+
+
 
 
